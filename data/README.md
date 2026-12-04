@@ -123,6 +123,8 @@ The records cover the period from 1 December 2009 to 9 December 2011.
 The retailer primarily sells giftware, and its customer base includes wholesalers.
 
 The dataset contains approximately 1,067,371 transaction records.
+- Invoice numbers beginning with 'C' indicate cancellations,
+  according to the official UCI dataset documentation.
 
 ### Dataset Fields
 
