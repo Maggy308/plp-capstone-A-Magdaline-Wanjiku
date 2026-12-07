@@ -201,3 +201,11 @@ The `reports/` folder contains:
 ---
 
 **Project Focus:** Using data analytics, SQL, statistical methods and visualisation to transform retail transaction data into actionable business insights.
+
+
+## Final Presentation
+
+The recorded presentation for my PLP Data Analytics Capstone Track A is available below.
+
+[Watch the Final Capstone Presentation](https://github.com/Maggy308/plp-capstone-A-Magdaline-Wanjiku/releases/tag/v1.0)
+
